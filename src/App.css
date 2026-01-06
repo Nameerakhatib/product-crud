@@ -1,3 +1,9 @@
+/* Add this to change the overall page background */
+body {
+  background-color: pink;
+  margin: 0;
+}
+
 .App {
   text-align: center;
 }
@@ -14,18 +20,21 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  /* Changed from #282c34 to lightblue */
+  background-color: lightblue; 
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  /* Changed text color to black for better contrast on light blue */
+  color: black;
 }
 
 .App-link {
-  color: #61dafb;
+  /* Adjusted link color to be visible on light blue */
+  color: #0056b3;
 }
 
 @keyframes App-logo-spin {
